@@ -1,0 +1,19 @@
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files
+*.sim/
+*.str
+*.debug_nets
+
+#bitstream adjacent
+*.bit
+*.bin
+*.ltx
+
+#logs
+*.log
+*.jou
+
+#backup
+*.bak
