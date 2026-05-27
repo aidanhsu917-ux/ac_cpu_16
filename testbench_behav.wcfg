@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="testbench_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="testbench" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000 us"></ZoomStartTime>
+      <ZoomEndTime time="78.500001 us"></ZoomEndTime>
+      <Cursor1Time time="17.500000 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="206"></NameColumnWidth>
+      <ValueColumnWidth column_width="92"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="53" />
+   <wvobject fp_name="/testbench/mem" type="array">
+      <obj_property name="ElementShortName">mem[0:4095][15:0]</obj_property>
+      <obj_property name="ObjectShortName">mem[0:4095][15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/a_tb" type="array">
+      <obj_property name="ElementShortName">a_tb[11:0]</obj_property>
+      <obj_property name="ObjectShortName">a_tb[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/rd_tb" type="array">
+      <obj_property name="ElementShortName">rd_tb[15:0]</obj_property>
+      <obj_property name="ObjectShortName">rd_tb[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/wd_tb" type="array">
+      <obj_property name="ElementShortName">wd_tb[15:0]</obj_property>
+      <obj_property name="ObjectShortName">wd_tb[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/clk_tb" type="logic">
+      <obj_property name="ElementShortName">clk_tb</obj_property>
+      <obj_property name="ObjectShortName">clk_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/rst_n_tb" type="logic">
+      <obj_property name="ElementShortName">rst_n_tb</obj_property>
+      <obj_property name="ObjectShortName">rst_n_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/RWn_tb" type="logic">
+      <obj_property name="ElementShortName">RWn_tb</obj_property>
+      <obj_property name="ObjectShortName">RWn_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/end_flag_tb" type="logic">
+      <obj_property name="ElementShortName">end_flag_tb</obj_property>
+      <obj_property name="ObjectShortName">end_flag_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/clk_cpu" type="logic">
+      <obj_property name="ElementShortName">clk_cpu</obj_property>
+      <obj_property name="ObjectShortName">clk_cpu</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/rst_n_cpu" type="logic">
+      <obj_property name="ElementShortName">rst_n_cpu</obj_property>
+      <obj_property name="ObjectShortName">rst_n_cpu</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/rd_cpu" type="array">
+      <obj_property name="ElementShortName">rd_cpu[15:0]</obj_property>
+      <obj_property name="ObjectShortName">rd_cpu[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/wd_cpu" type="array">
+      <obj_property name="ElementShortName">wd_cpu[15:0]</obj_property>
+      <obj_property name="ObjectShortName">wd_cpu[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/a_cpu" type="array">
+      <obj_property name="ElementShortName">a_cpu[11:0]</obj_property>
+      <obj_property name="ObjectShortName">a_cpu[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/RWn_cpu" type="logic">
+      <obj_property name="ElementShortName">RWn_cpu</obj_property>
+      <obj_property name="ObjectShortName">RWn_cpu</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/end_flag_cpu" type="logic">
+      <obj_property name="ElementShortName">end_flag_cpu</obj_property>
+      <obj_property name="ObjectShortName">end_flag_cpu</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/ac_now_cpu" type="array">
+      <obj_property name="ElementShortName">ac_now_cpu[15:0]</obj_property>
+      <obj_property name="ObjectShortName">ac_now_cpu[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/md_now_cpu" type="array">
+      <obj_property name="ElementShortName">md_now_cpu[15:0]</obj_property>
+      <obj_property name="ObjectShortName">md_now_cpu[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/ir_now_cpu" type="array">
+      <obj_property name="ElementShortName">ir_now_cpu[15:0]</obj_property>
+      <obj_property name="ObjectShortName">ir_now_cpu[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/ac_next_cpu" type="array">
+      <obj_property name="ElementShortName">ac_next_cpu[15:0]</obj_property>
+      <obj_property name="ObjectShortName">ac_next_cpu[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/c_now_cpu" type="logic">
+      <obj_property name="ElementShortName">c_now_cpu</obj_property>
+      <obj_property name="ObjectShortName">c_now_cpu</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/c_next_cpu" type="logic">
+      <obj_property name="ElementShortName">c_next_cpu</obj_property>
+      <obj_property name="ObjectShortName">c_next_cpu</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/pos_cpu" type="logic">
+      <obj_property name="ElementShortName">pos_cpu</obj_property>
+      <obj_property name="ObjectShortName">pos_cpu</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/ma_now_cpu" type="array">
+      <obj_property name="ElementShortName">ma_now_cpu[11:0]</obj_property>
+      <obj_property name="ObjectShortName">ma_now_cpu[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/ma_next_cpu" type="array">
+      <obj_property name="ElementShortName">ma_next_cpu[11:0]</obj_property>
+      <obj_property name="ObjectShortName">ma_next_cpu[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/inc_line_cpu" type="array">
+      <obj_property name="ElementShortName">inc_line_cpu[11:0]</obj_property>
+      <obj_property name="ObjectShortName">inc_line_cpu[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/pc_now_cpu" type="array">
+      <obj_property name="ElementShortName">pc_now_cpu[11:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_now_cpu[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/pc_next_cpu" type="array">
+      <obj_property name="ElementShortName">pc_next_cpu[11:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_next_cpu[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/enable_cpu" type="array">
+      <obj_property name="ElementShortName">enable_cpu[5:0]</obj_property>
+      <obj_property name="ObjectShortName">enable_cpu[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/aluc_cpu" type="array">
+      <obj_property name="ElementShortName">aluc_cpu[2:0]</obj_property>
+      <obj_property name="ObjectShortName">aluc_cpu[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/mux_ctrl_cpu" type="array">
+      <obj_property name="ElementShortName">mux_ctrl_cpu[3:0]</obj_property>
+      <obj_property name="ObjectShortName">mux_ctrl_cpu[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/alu0/clk_alu" type="logic">
+      <obj_property name="ElementShortName">clk_alu</obj_property>
+      <obj_property name="ObjectShortName">clk_alu</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/alu0/rst_n_alu" type="logic">
+      <obj_property name="ElementShortName">rst_n_alu</obj_property>
+      <obj_property name="ObjectShortName">rst_n_alu</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/alu0/controllercode_alu" type="array">
+      <obj_property name="ElementShortName">controllercode_alu[2:0]</obj_property>
+      <obj_property name="ObjectShortName">controllercode_alu[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/alu0/mdinput_alu" type="array">
+      <obj_property name="ElementShortName">mdinput_alu[15:0]</obj_property>
+      <obj_property name="ObjectShortName">mdinput_alu[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/alu0/ac_in_alu" type="array">
+      <obj_property name="ElementShortName">ac_in_alu[15:0]</obj_property>
+      <obj_property name="ObjectShortName">ac_in_alu[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/alu0/carry_reg_alu" type="logic">
+      <obj_property name="ElementShortName">carry_reg_alu</obj_property>
+      <obj_property name="ObjectShortName">carry_reg_alu</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/alu0/pos_alu" type="logic">
+      <obj_property name="ElementShortName">pos_alu</obj_property>
+      <obj_property name="ObjectShortName">pos_alu</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/alu0/carryout_alu" type="logic">
+      <obj_property name="ElementShortName">carryout_alu</obj_property>
+      <obj_property name="ObjectShortName">carryout_alu</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/alu0/out_alu" type="array">
+      <obj_property name="ElementShortName">out_alu[15:0]</obj_property>
+      <obj_property name="ObjectShortName">out_alu[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/alu0/temp_sum_alu" type="array">
+      <obj_property name="ElementShortName">temp_sum_alu[16:0]</obj_property>
+      <obj_property name="ObjectShortName">temp_sum_alu[16:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/controller0/opbegin_ctrlr" type="array">
+      <obj_property name="ElementShortName">opbegin_ctrlr[3:0]</obj_property>
+      <obj_property name="ObjectShortName">opbegin_ctrlr[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/controller0/pos_ctrlr" type="logic">
+      <obj_property name="ElementShortName">pos_ctrlr</obj_property>
+      <obj_property name="ObjectShortName">pos_ctrlr</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/controller0/clk_ctrlr" type="logic">
+      <obj_property name="ElementShortName">clk_ctrlr</obj_property>
+      <obj_property name="ObjectShortName">clk_ctrlr</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/controller0/rst_n_ctrlr" type="logic">
+      <obj_property name="ElementShortName">rst_n_ctrlr</obj_property>
+      <obj_property name="ObjectShortName">rst_n_ctrlr</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/controller0/enable_ctrlr" type="array">
+      <obj_property name="ElementShortName">enable_ctrlr[5:0]</obj_property>
+      <obj_property name="ObjectShortName">enable_ctrlr[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/controller0/mux_ctrl_ctrlr" type="array">
+      <obj_property name="ElementShortName">mux_ctrl_ctrlr[3:0]</obj_property>
+      <obj_property name="ObjectShortName">mux_ctrl_ctrlr[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/controller0/RWn_ctrlr" type="logic">
+      <obj_property name="ElementShortName">RWn_ctrlr</obj_property>
+      <obj_property name="ObjectShortName">RWn_ctrlr</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/controller0/end_flag_ctrlr" type="logic">
+      <obj_property name="ElementShortName">end_flag_ctrlr</obj_property>
+      <obj_property name="ObjectShortName">end_flag_ctrlr</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/controller0/ALUc_ctrlr" type="array">
+      <obj_property name="ElementShortName">ALUc_ctrlr[2:0]</obj_property>
+      <obj_property name="ObjectShortName">ALUc_ctrlr[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/controller0/state_now" type="array">
+      <obj_property name="ElementShortName">state_now[31:0]</obj_property>
+      <obj_property name="ObjectShortName">state_now[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/controller0/state_next" type="array">
+      <obj_property name="ElementShortName">state_next[31:0]</obj_property>
+      <obj_property name="ObjectShortName">state_next[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/controller0/op" type="array">
+      <obj_property name="ElementShortName">op[2:0]</obj_property>
+      <obj_property name="ObjectShortName">op[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/cpu0/controller0/my_am" type="logic">
+      <obj_property name="ElementShortName">my_am</obj_property>
+      <obj_property name="ObjectShortName">my_am</obj_property>
+   </wvobject>
+</wave_config>
